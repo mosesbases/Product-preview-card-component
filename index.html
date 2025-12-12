@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- displays site properly based on user's device -->
+
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./images/favicon-32x32.png"
+    />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <title>Frontend Mentor | Product preview card component</title>
+
+    <!-- <style>
+    .attribution { font-size: 11px; text-align: center; }
+    .attribution a { color: hsl(228, 45%, 44%); }
+  </style> -->
+  </head>
+  <body class="bg-[hsl(30,38%,92%)] p-[1rem]">
+    <main class="flex items-center justify-center flex-col h-screen gap-[2rem]">
+      <div
+        class="flex items-center justify-center max-w-xl max-[630px]:flex-col max-[630px]:w-full"
+      >
+        <div class="w-2xs h-[25rem] max-[630px]:h-auto max-[630px]:w-full">
+          <img
+            src="images/image-product-desktop.jpg"
+            alt="image-product-desktop"
+            class="w-full h-full object-cover rounded-l-xl max-[630px]:hidden"
+          />
+          <img
+            src="images/image-product-mobile.jpg"
+            alt="image-product-mobile"
+            class="hidden max-[630px]:block max-[630px]:rounded-t-xl"
+          />
+        </div>
+        <div
+          class="bg-[hsl(0,0%,100%)] p-[2rem] w-2xs rounded-r-xl max-[630px]:w-full max-[630px]:rounded-b-xl"
+        >
+          <h2
+            class="font-[Montserrat] text-sm font-medium text-[color:hsl(228,12%,48%)] mb-[1rem]"
+          >
+            PERFUME
+          </h2>
+          <h1
+            class="font-[Fraunces] text-3xl font-bold text-[color:hsl(212,21%,14%)] mb-[1rem] leading-[1.8rem]"
+          >
+            Gabrielle Essence Eau De Parfum
+          </h1>
+          <p
+            class="font-[Montserrat] text-sm font-medium text-[color:hsl(228,12%,48%)] mb-[1.4rem]"
+          >
+            Afloral, solar nad voluptuous interpretation composed by Olivier
+            Plge, Perfumer-Creator for the Houses of CHANEL.
+          </p>
+          <div class="flex items-center gap-[1rem] mb-[1.2rem]">
+            <h1
+              class="font-[Fraunces] text-3xl font-bold text-[color:hsl(158,36%,37%)]"
+            >
+              $149.99
+            </h1>
+            <span
+              class="font-[Montserrat] text-sm font-medium text-[color:hsl(228,12%,48%)] line-through"
+              >$169.99</span
+            >
+          </div>
+          <button
+            class="w-36 h-12 cursor-pointer rounded-full text-base font-inherit border-none relative overflow-hidden z-10 shadow-neuromorphic hover:shadow-neuromorphic-hover transition-shadow duration-300 group w-full flex items-center justify-center gap-[0.8rem] bg-[hsl(158,36%,37%)] p-[0.6rem] rounded-md"
+          >
+            <img src="images/icon-cart.svg" alt="icon-cart" />
+            <span
+              class="absolute top-0 left-0 w-0 h-full rounded-md bg-gradient-to-r from-[#3c8067ff] to-[#0fd850] transition-all duration-500 ease-in-out group-hover:w-full z-[-1]"
+            ></span>
+
+            <span
+              class="font-[Montserrat] font-medium text-sm text-[color:hsl(0,0%,100%)]"
+              >Add to Cart</span
+            >
+          </button>
+        </div>
+      </div>
+
+      <div class="text-center text-sm">
+        <span> Challenge by</span>
+        <a
+          href="https://www.frontendmentor.io?ref=challenge"
+          target="_blank"
+          class="text-[color:hsl(228,45%,45%)]"
+          >Frontend Mentor</a
+        >. Coded by
+        <a
+          href="https://www.frontendmentor.io/profile/mosesbases"
+          class="text-[color:hsl(228,45%,45%)]"
+          >Mosesbases</a
+        >.
+      </div>
+    </main>
+  </body>
+</html>
